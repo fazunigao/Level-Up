@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level-Up Gamer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+  <h1>LEVEL-UP GAMER</h1>
+  <div class="header-right">
+    <nav id="menu">
+      <a href="#productos">Productos</a>
+      <a href="#mision">Misión</a>
+      <a href="#vision">Visión</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="login-btn" id="open-login-modal">Iniciar sesión</button>
+  </div>
+  <button class="menu-btn" id="menu-btn">☰</button>
+  </header>
+
+  <section class="hero">
+    <h2>¡Desafía tus límites!</h2>
+    <p>Consolas, accesorios, computadores y más para la comunidad gamer en Chile.</p>
+    <button id="cta-btn">Explorar catálogo</button>
+  </section>
+
+  <section id="productos" class="productos">
+  <h3>Productos Destacados</h3>
+  <div class="grid">
+  <div class="card" data-categoria="juegos">
+    <img src="https://ansaldo.cl/cdn/shop/files/17645_66f20db0-ba69-416f-af76-dfbe9486ea3c.jpg?v=1745861121" alt="Catan">
+    <h4>Catan</h4>
+    <p>$29.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="juegos">
+    <img src="https://www.cardgame.cl/cdn/shop/products/Carcassone_2022_1200x1200.jpg?v=1658269101" alt="Carcassonne">
+    <h4>Carcassonne</h4>
+    <p>$24.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="accesorios">
+    <img src="https://bestmart.cl/cdn/shop/products/6430657_sd.jpg?v=1674681800" alt="Controlador Inalámbrico Xbox Series X">
+    <h4>Joystick Inalámbrico Xbox Series X</h4>
+    <p>$59.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="accesorios">
+    <img src="https://row.hyperx.com/cdn/shop/files/hyperx_cloud_ii_red_1_main.jpg?v=1737720332&width=832" alt="Auriculares Gamer HyperX Cloud II">
+    <h4>Auriculares Gamer HyperX Cloud II</h4>
+    <p>$79.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="consolas">
+    <img src="https://bestmart.cl/cdn/shop/files/NUEVOFORMATOCONSOLAPS5_1.jpg?v=1747924358" alt="PlayStation 5">
+    <h4>PlayStation 5</h4>
+    <p>$549.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="computadores">
+    <img src="https://intercompras.com/images/product/ASUS_90PF04T2-M001Y0_241216125955.jpg" alt="PC Gamer ASUS ROG Strix">
+    <h4>PC Gamer ASUS ROG Strix</h4>
+    <p>$1.299.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="sillas">
+    <img src="https://soytechno.com/wp-content/uploads/2024/11/Secretlab-TITAN-Evo-2022-House-Stark-R22PU-STARK.jpg" alt="Silla Gamer Secretlab Titan">
+    <h4>Silla Gamer Secretlab Titan</h4>
+    <p>$349.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="mouse">
+    <img src="https://tienda.lancenter.cl/674-large_default/g502-heroe.jpg" alt="Mouse Gamer Logitech G502 HERO">
+    <h4>Mouse Gamer Logitech G502 HERO</h4>
+    <p>$49.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="mousepad">
+    <img src="https://dz019gex1wne1.cloudfront.net/_img_productos/2-1729283776.jpg" alt="Mousepad Razer Goliathus Extended Chroma">
+    <h4>Mousepad Razer Goliathus Extended Chroma</h4>
+    <p>$29.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+  <div class="card" data-categoria="poleras">
+    <img src="https://i.imgur.com/eAFGvsO.jpeg" alt="Polera Gamer Personalizada 'Level-Up'">
+    <h4>Polera Gamer Personalizada 'Level-Up'</h4>
+    <p>$14.990 CLP</p>
+    <button class="buy-btn">Añadir al carrito</button>
+  </div>
+</div>
+  </section>
+
+  <section id="mision" class="mision-vision">
+    <h3>Misión</h3>
+    <p>Proporcionar productos de alta calidad para gamers en todo Chile, ofreciendo una experiencia de
+compra única y personalizada, con un enfoque en la satisfacción del cliente y el crecimiento de la
+comunidad gamer.</p>
+  </section>
+
+  <section id="vision" class="mision-vision">
+    <h3>Visión</h3>
+    <p>Ser la tienda online líder en productos para gamers en Chile, reconocida por su innovación, servicio
+al cliente excepcional, y un programa de fidelización basado en gamificación que recompense a
+nuestros clientes más fieles.</p>
+  </section>
+
+  <footer id="contacto">
+  <div class="footer-content">
+    <div class="footer-section about">
+      <h4>Level-Up Gamer</h4>
+      <p>Tu tienda gamer en Chile. Consolas, accesorios y más.</p>
+      <p><strong>Email:</strong> contacto@levelupgamer.cl</p>
+      <p><strong>Teléfono:</strong> +56 9 1234 5678</p>
+    </div>
+    <div class="footer-section links">
+      <h4>Enlaces</h4>
+      <a href="#productos">Productos</a>
+      <a href="#mision">Misión</a>
+      <a href="#vision">Visión</a>
+      <a href="#" id="open-contact-modal">Contacto</a>
+      <a href="#">Política de Privacidad</a>
+      <a href="#">Términos y Condiciones</a>
+    </div>
+    <div class="footer-section social">
+      <h4>Síguenos</h4>
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 Level-Up Gamer - Todos los derechos reservados
+  </div>
+</footer>
+<!-- Modal de contacto -->
+<div id="contact-modal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="close-contact-modal">&times;</span>
+    <h3>Contacto</h3>
+    <form class="contact-form">
+      <label for="contact-email">Correo electrónico:</label>
+      <input type="email" id="contact-email" name="contact-email" required placeholder="tu@email.com">
+      <span class="error-message" id="contact-email-error"></span>
+
+      <label for="contact-message">Mensaje:</label>
+      <textarea id="contact-message" name="contact-message" rows="5" required placeholder="Escribe tu mensaje aquí"></textarea>
+      <span class="error-message" id="contact-message-error"></span>
+
+      <button type="submit">Enviar</button>
+      <span class="success-message" id="contact-success"></span>
+    </form>
+  </div>
+</div>
+  <!-- Modal de inicio de sesión/registro -->
+<div id="login-modal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="close-login-modal">&times;</span>
+    <div class="modal-tabs">
+      <button id="tab-login" class="active">Iniciar sesión</button>
+      <button id="tab-register">Registrarse</button>
+    </div>
+    <!-- Formulario de inicio de sesión -->
+    <form id="login-form" class="modal-form">
+      <h3>Iniciar sesión</h3>
+      <label for="login-email">Correo electrónico:</label>
+      <input type="email" id="login-email" required autocomplete="username">
+      <span class="error-message" id="email-error"></span>
+      <label for="login-password">Contraseña:</label>
+      <input type="password" id="login-password" required minlength="6" autocomplete="current-password">
+      <span class="error-message" id="password-error"></span>
+      <button type="submit">Ingresar</button>
+      <span class="success-message" id="login-success"></span>
+    </form>
+    <!-- Formulario de registro -->
+    <form id="register-form" class="modal-form" style="display:none;">
+  <h3>Registrarse</h3>
+  <label for="register-email">Correo electrónico:</label>
+  <input type="email" id="register-email" required autocomplete="username" placeholder="ejemplo@email.com">
+  <span class="error-message" id="register-email-error"></span>
+  <span class="success-message" id="register-discount-message"></span>
+  <label for="register-password">Contraseña:</label>
+  <input type="password" id="register-password" required minlength="6" autocomplete="new-password" placeholder="Mínimo 6 caracteres">
+  <span class="error-message" id="register-password-error"></span>
+  <label for="register-password2">Repetir contraseña:</label>
+  <input type="password" id="register-password2" required minlength="6" autocomplete="new-password" placeholder="Repite la contraseña">
+  <span class="error-message" id="register-password2-error"></span>
+  <label for="register-birthdate">Fecha de nacimiento:</label>
+  <input type="date" id="register-birthdate" required>
+  <span class="error-message" id="register-birthdate-error"></span>
+  <label for="register-gamer-tag">Gamer Tag (opcional):</label>
+  <input type="text" id="register-gamer-tag" name="gamer-tag" list="gamertags" autocomplete="nickname" placeholder="Elige o escribe tu apodo">
+  <datalist id="gamertags">
+    <option value="ProGamerCL">
+    <option value="NoobMaster69">
+    <option value="ChileanHero">
+    <option value="LevelUpKing">
+  </datalist>
+  <button type="submit">Crear cuenta</button>
+  <span class="success-message" id="register-success"></span>
+</form>
+  </div>
+</div>
+  
+  <script src="script.js"></script>
+</div>
+</body>
+</html>
